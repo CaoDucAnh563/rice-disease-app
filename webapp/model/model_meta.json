@@ -1,0 +1,33 @@
+{
+  "class_names": [
+    "Bacterial Leaf Blight",
+    "Brown Spot",
+    "Healthy Rice Leaf",
+    "Leaf Blast",
+    "Leaf scald",
+    "Sheath Blight"
+  ],
+  "class_vi": [
+    "Bạc lá",
+    "Đốm nâu",
+    "Lá khỏe",
+    "Đạo ôn lá",
+    "Bỏng lá",
+    "Khô vằn"
+  ],
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "input_name": "input",
+  "output_name": "logits",
+  "conf_threshold": 0.6,
+  "model_sha256": "83c4b922e5d3576f733fb97a372fd9f0f5b3ede86a096d8f8ddf3e9f6cc09bf8"
+}

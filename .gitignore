@@ -1,0 +1,7 @@
+__pycache__/
+ket_qua/
+tests/assets/
+node_modules/
+*.pth
+outputs/
+outputs_*/

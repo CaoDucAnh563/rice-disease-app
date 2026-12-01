@@ -1,0 +1,16 @@
+{
+  "name": "Soi bệnh lúa",
+  "short_name": "Soi bệnh lúa",
+  "description": "Hướng camera vào khóm lúa để nhận diện bệnh trên lá, chạy ngay trên điện thoại.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F2318",
+  "theme_color": "#0F2318",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,4 @@
+# Cho kiểm thử (tests/): python -m pytest tests/  và  python tests/make_test_assets.py
+-r requirements.txt
+onnx>=1.15
+pytest>=7

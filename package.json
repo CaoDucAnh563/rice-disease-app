@@ -1,0 +1,11 @@
+{
+  "name": "soi-benh-lua",
+  "private": true,
+  "description": "Kiểm thử lõi web app (webapp/rice-core.js) bằng ONNX Runtime Web, đối chiếu với bản Python",
+  "scripts": {
+    "test": "node tests/test_webcore.js"
+  },
+  "devDependencies": {
+    "onnxruntime-web": "1.20.1"
+  }
+}
